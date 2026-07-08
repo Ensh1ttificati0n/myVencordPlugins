@@ -1,0 +1,6 @@
+.vc-fd-active [class*="userArea"] button {
+    transition: all 0.15s ease;
+}
+.vc-fd-active [class*="userArea"] button:hover {
+    transform: scale(1.05);
+}
